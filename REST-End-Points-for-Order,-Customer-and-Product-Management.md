@@ -53,3 +53,66 @@ GET APIs
     <td class="tg-yw4l">An aggregated sum of all the orders placed by a customer</td>
   </tr>
 </table>
+
+POST APIs
+
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"><b>URL</b></th>
+    <th class="tg-yw4l"><b>Description</b></th>
+    <th class="tg-yw4l"><b>Request Body</b></th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/api/customer</td>
+    <td class="tg-yw4l">Create a new customer</td>
+    <td class="tg-yw4l">{ firstName, lastName, address }</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/api/createOrder</td>
+    <td class="tg-yw4l">Create a new order</td>
+    <td class="tg-yw4l">{ customer_id, product_id, currency }</td>
+  </tr>
+</table>
+
+PATCH APIS
+
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"><b>URL</b></th>
+    <th class="tg-yw4l"><b>Description</b></th>
+    <th class="tg-yw4l"><b>Path Parameters</b></th>
+    <th class="tg-yw4l"><b>Request Body</b></th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/api/editOrder/:order_id</td>
+    <td class="tg-yw4l">Edit an order</td>
+    <td class="tg-yw4l">order_id</td>
+    <td class="tg-yw4l">{ customer_id, product_id, currency }</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/api/customer/:_id</td>
+    <td class="tg-yw4l">Edit a customer</td>
+    <td class="tg-yw4l">customer_id</td>
+    <td class="tg-yw4l">{ firstName, lastName, address }</td>
+  </tr>
+</table>
+
+DELETE APIs
+
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"><b>URL</b></th>
+    <th class="tg-yw4l"><b>Description</b></th>
+    <th class="tg-yw4l"><b>Path Parameters</b></th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/api/order/:order_id</td>
+    <td class="tg-yw4l">Delete an order</td>
+    <td class="tg-yw4l">order_id</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/api/customer/:_id</td>
+    <td class="tg-yw4l">Delete a customer</td>
+    <td class="tg-yw4l">customer_id</td>
+  </tr>
+</table>
